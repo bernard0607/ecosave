@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Frequently Asked Questions about Ecosave Africa's sustainable solutions in waste management, water treatment, and renewable energy across Africa.">
+    <meta name="keywords" content="Ecosave Africa, FAQ, waste management, water treatment, renewable energy, sustainability, Africa, Ecotreat, Odourex">
+    <meta name="author" content="Ecosave Africa">
+    <meta name="theme-color" content="#2a7a3e">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <title>FAQ | Ecosave Africa - Sustainable Solutions for Africa</title>
+    
+    <!-- Bootstrap core CSS -->
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Additional CSS Files -->
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/templatemo-seo-dream.css">
+    <link rel="stylesheet" href="assets/css/animated.css">
+    <link rel="stylesheet" href="assets/css/owl.css">
+    <link rel="stylesheet" href="assets/css/ecosave-custom.css">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+      /* FAQ Hero Section */
+      .faq-hero {
+        background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80') no-repeat center center/cover;
+        color: white;
+        padding: 180px 0 100px;
+        text-align: center;
+        margin: 0;
+        min-height: 60vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        overflow: hidden;
+      }
+      
+      .faq-hero:before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: linear-gradient(135deg, rgba(42, 122, 62, 0.2) 0%, rgba(42, 122, 62, 0.1) 100%);
+        z-index: 1;
+      }
+      
+      .faq-hero .container {
+        position: relative;
+        z-index: 2;
+      }
+      
+      /* FAQ Content Section */
+      .faq-content {
+        background-color: #f8f9fa;
+      }
+      
+      .faq-content h2 {
+        color: #2a3a4a;
+        font-weight: 700;
+        position: relative;
+        display: inline-block;
+      }
+      
+      .faq-content h2:after {
+        content: '';
+        position: absolute;
+        width: 60px;
+        height: 3px;
+        background: #2a7a3e;
+        bottom: -15px;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+      
+      .faq-content .lead {
+        color: #6c757d;
+        max-width: 700px;
+        margin: 1.5rem auto 0;
+      }
+      
+      .faq-category h3 {
+        color: #2a7a3e;
+        font-weight: 600;
+        position: relative;
+        padding-bottom: 10px;
+      }
+      
+      .faq-category h3:after {
+        content: '';
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 50px;
+        height: 2px;
+        background: #2a7a3e;
+      }
+      
+      .faq-item {
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+        margin-bottom: 20px;
+        overflow: hidden;
+        transition: all 0.3s ease;
+        border: 1px solid #e9ecef;
+      }
+      
+      .faq-item:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+      }
+      
+      .faq-question {
+        padding: 20px 25px;
+        background: #f8f9fa;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-weight: 600;
+        color: #2a3a4a;
+        transition: all 0.3s ease;
+      }
+      
+      .faq-question:hover {
+        background: #f1f8ff;
+        color: #2a7a3e;
+      }
+      
+      .faq-question i {
+        transition: transform 0.3s ease;
+      }
+      
+      .faq-question.active i {
+        transform: rotate(180deg);
+      }
+      
+      .faq-answer {
+        padding: 0 25px;
+        max-height: 0;
+        overflow: hidden;
+        transition: all 0.4s ease;
+        opacity: 0;
+        box-sizing: border-box;
+      }
+      
+      .faq-answer.show {
+        padding: 20px 25px;
+        max-height: 2000px; /* Increased to accommodate longer content */
+        opacity: 1;
+        border-top: 1px solid #e9ecef;
+        overflow-y: visible;
+      }
+      
+      .faq-answer p:last-child {
+        margin-bottom: 0;
+      }
+      
+      .faq-answer p {
+        margin-bottom: 0;
+        color: #495057;
+        line-height: 1.7;
+      }
+      
+      .faq-item {
+        margin-bottom: 30px;
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+        overflow: hidden;
+        transition: all 0.3s ease;
+      }
+      
+      .faq-item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+      }
+      
+      .faq-question {
+        padding: 25px 30px;
+        background: #f8f9fa;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-weight: 600;
+        color: #2a3a4a;
+        transition: all 0.3s ease;
+      }
+      
+      .faq-question:hover {
+        background: #f1f5f1;
+        color: #2a7a3e;
+      }
+      
+      .faq-answer {
+        padding: 25px 30px;
+        display: none;
+        border-top: 1px solid #eee;
+        color: #555;
+        line-height: 1.7;
+      }
+      
+      .faq-question i {
+        transition: transform 0.3s ease;
+      }
+      
+      .faq-question.active i {
+        transform: rotate(180deg);
+      }
+      
+      .faq-category {
+        margin-bottom: 50px;
+      }
+      
+      .faq-category h3 {
+        position: relative;
+        padding-bottom: 15px;
+        margin-bottom: 30px;
+        color: #2a3a4a;
+      }
+      
+      .faq-category h3:after {
+        content: '';
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 60px;
+        height: 3px;
+        background: #2a7a3e;
+      }
+      
+      .cta-section {
+        background: linear-gradient(135deg, #2a7a3e 0%, #1a5a2c 100%);
+        padding: 80px 0;
+        color: white;
+        text-align: center;
+        margin-top: 50px;
+      }
+      
+      .cta-buttons .btn {
+        margin: 10px;
+        min-width: 200px;
+      }
+      
+      @media (max-width: 768px) {
+        .cta-buttons .btn {
+          display: block;
+          width: 100%;
+          margin: 10px 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ***** Preloader Start ***** -->
+    <div id="js-preloader" class="js-preloader">
+      <div class="preloader-inner">
+        <span class="dot"></span>
+        <div class="dots">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+    <!-- ***** Preloader End ***** -->
+
+    <!-- ***** Header Area Start ***** -->
+    <header class="header-area header-sticky wow slideInDown" data-wow-duration="0.75s" data-wow-delay="0s">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <nav class="main-nav">
+              <!-- ***** Logo Start ***** -->
+              <a href="index.html" class="logo">
+                <h4>EcoSave <span>Africa</span> <img src="assets/images/logo-icon.png" alt="EcoSave Africa Logo"></h4>
+              </a>
+              <!-- ***** Logo End ***** -->
+              <!-- ***** Menu Start ***** -->
+              <ul class="nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="solutions.html">Solutions</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="faq.html" class="active">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><div class="main-blue-button"><a href="get-a-quote.html">Get a Quote</a></div></li>
+              </ul>        
+              <a class='menu-trigger'>
+                  <span>Menu</span>
+              </a>
+              <!-- ***** Menu End ***** -->
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- ***** Header Area End ***** -->
+
+    <!-- ***** Hero Area Start ***** -->
+    <section class="faq-hero">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-10 offset-lg-1 text-center">
+            <h1 class="display-4 fw-bold mb-4">Frequently Asked Questions</h1>
+            <p class="lead mb-4">Find answers to common questions about our products and services.</p>
+            <a href="#contact" class="btn btn-light btn-lg">
+              <i class="bi bi-headset me-2"></i>Contact Support
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ***** Hero Area End ***** -->
+
+    <!-- ***** FAQ Content Start ***** -->
+    <section class="faq-content section py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <div class="text-center mb-5 position-relative">
+              <div class="position-absolute top-0 start-50 translate-middle" style="opacity: 0.05; z-index: -1;">
+                <i class="bi bi-question-circle" style="font-size: 15rem; color: #2a7a3e;"></i>
+              </div>
+              <h2 class="mb-3">Expert Answers to Your Questions</h2>
+              <p class="lead text-muted">Browse through our comprehensive FAQ section to find detailed information about our environmental solutions and services.</p>
+              <div class="mt-4">
+                <img src="https://images.unsplash.com/photo-1573497491208-455b97214a1b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" 
+                     alt="Team discussing solutions" 
+                     class="img-fluid rounded-3 shadow" 
+                     style="max-height: 300px; object-fit: cover;">
+              </div>
+            </div>
+            
+            <!-- General Questions -->
+            <div class="faq-category mb-5">
+              <h3 class="mb-4 pb-2 border-bottom">General Questions</h3>
+              
+              <div class="faq-item">
+                <div class="faq-question">
+                  <span>What does Ecosave Africa do?</span>
+                  <i class="bi bi-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                  <p>We provide sustainable solutions in waste management, water treatment, renewable energy, and environmental management tailored to Africa's unique needs. Our innovative products and services help organizations and communities reduce their environmental impact while improving efficiency and reducing costs.</p>
+                </div>
+              </div>
+              
+              <div class="faq-item">
+                <div class="faq-question">
+                  <span>Where are you based?</span>
+                  <i class="bi bi-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                  <p>Our office is located at Modern Centre Building, 1st Floor, Room 102/103, Kitengela, Kenya. However, we serve clients across Africa, with active projects in multiple countries. Our team is equipped to provide both local support and regional implementation.</p>
+                </div>
+              </div>
+              
+              <div class="faq-item">
+                <div class="faq-question">
+                  <span>Who can benefit from your solutions?</span>
+                  <i class="bi bi-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                  <p>Our clients include hospitals, schools, industries, hotels, municipalities, farms, and communities looking for cost-effective, eco-friendly solutions. Whether you're a small business, large corporation, or public institution, we can design a solution that meets your specific environmental and sustainability needs.</p>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Products & Services -->
+            <div class="faq-category">
+              <h3>Products & Services</h3>
+              
+              <div class="faq-item">
+                <div class="faq-question">
+                  <span>What is Ecotreat®?</span>
+                  <i class="bi bi-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                  <p>Ecotreat® is a powerful microbial solution that breaks down organic waste onsite, eliminating foul odors, reducing disposal costs, and creating safer byproducts. Our proprietary blend of beneficial bacteria and enzymes accelerates the natural decomposition process, making it an ideal solution for waste management in various settings.</p>
+                </div>
+              </div>
+              
+              <div class="faq-item">
+                <div class="faq-question">
+                  <span>How does Odourex® work?</span>
+                  <i class="bi bi-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                  <p>Odourex® is a natural odor neutralizer that eliminates unpleasant smells from landfills, wastewater plants, and industrial facilities without harming people or the environment. It works by breaking down odor-causing compounds at the molecular level, rather than just masking them with fragrances.</p>
+                </div>
+              </div>
+              
+              <div class="faq-item">
+                <div class="faq-question">
+                  <span>Do you offer custom solutions?</span>
+                  <i class="bi bi-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                  <p>Yes! Every institution has unique challenges, so we design customized systems for waste, water, and energy management. Our team of experts will assess your specific needs and develop a tailored solution that addresses your particular requirements and constraints.</p>
+                </div>
+              </div>
+              
+              <div class="faq-item">
+                <div class="faq-question">
+                  <span>Are your products safe for people and the environment?</span>
+                  <i class="bi bi-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                  <p>Absolutely. All our products and systems are non-toxic, eco-friendly, and compliant with environmental regulations. We prioritize the safety of both people and the planet in all our solutions, using only biodegradable and environmentally responsible ingredients.</p>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Projects & Impact -->
+            <div class="faq-category">
+              <h3>Projects & Impact</h3>
+              
+              <div class="faq-item">
+                <div class="faq-question">
+                  <span>Can I see examples of your work?</span>
+                  <i class="bi bi-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                  <p>Yes — visit our <a href="projects.html" class="text-primary">Projects Page</a> to explore real case studies in healthcare, education, industry, and community development. We've successfully implemented solutions for a wide range of clients across Africa, and we're proud to share their success stories.</p>
+                </div>
+              </div>
+              
+              <div class="faq-item">
+                <div class="faq-question">
+                  <span>How do you measure impact?</span>
+                  <i class="bi bi-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                  <p>We measure impact through waste diverted from landfills, clean water delivered, renewable energy generated, and community health improvements. Our comprehensive monitoring and evaluation framework ensures that we can quantify the environmental, social, and economic benefits of our projects.</p>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Partnership & Support -->
+            <div class="text-center my-5 py-4" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9f5eb 100%); border-radius: 10px;">
+              <h3 class="mb-4">Need More Help?</h3>
+              <p class="lead mb-4">Our team is ready to assist you with any additional questions or specific inquiries.</p>
+              <a href="contact.html" class="btn btn-primary btn-lg">Contact Our Support Team</a>
+            </div>
+            
+            <div class="faq-category">
+              <h3>Partnership & Support</h3>
+              
+              <div class="faq-item">
+                <div class="faq-question">
+                  <span>How can my organization work with Ecosave Africa?</span>
+                  <i class="bi bi-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                  <p>Simply reach out via our <a href="contact.html" class="text-primary">Contact Page</a>. We'll schedule a consultation to assess your needs and recommend the best solutions. Our team will guide you through the entire process, from initial assessment to implementation and beyond.</p>
+                </div>
+              </div>
+              
+              <div class="faq-item">
+                <div class="faq-question">
+                  <span>Do you provide training?</span>
+                  <i class="bi bi-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                  <p>Yes. We train your staff on how to operate and maintain systems for long-term sustainability. Our training programs are comprehensive and tailored to different skill levels, ensuring that your team is fully equipped to manage the solutions we implement.</p>
+                </div>
+              </div>
+              
+              <div class="faq-item">
+                <div class="faq-question">
+                  <span>What kind of after-sales support do you offer?</span>
+                  <i class="bi bi-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                  <p>We provide technical support, maintenance, and monitoring to ensure your system runs efficiently. Our support team is available to address any questions or concerns you may have, and we offer regular maintenance services to keep your systems operating at peak performance.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ***** FAQ Content End ***** -->
+    
+    <!-- ***** CTA Section Start ***** -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 offset-lg-2 text-center">
+            <h2 class="mb-4">Still have questions?</h2>
+            <p class="mb-5">If you can't find the answer you're looking for, our team is here to help. Contact us for more information about our products and services.</p>
+            <div class="cta-buttons">
+              <a href="contact.html" class="btn btn-light btn-lg me-3">Contact Us</a>
+              <a href="get-a-quote.html" class="btn btn-outline-light btn-lg">Get a Quote</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ***** CTA Section End ***** -->
+    
+    <!-- Footer -->
+    <footer class="footer bg-dark text-white pt-5 pb-3">
+      <div class="container">
+        <div class="row g-4">
+          <!-- About Column -->
+          <div class="col-lg-4 mb-4 mb-lg-0">
+            <h5 class="text-uppercase mb-4">EcoSave Africa</h5>
+            <p>Leading the way in sustainable environmental solutions across Africa with innovative waste management, water treatment, and renewable energy solutions.</p>
+            <div class="social-links mt-4">
+              <a href="#" class="text-white me-3"><i class="bi bi-linkedin"></i></a>
+              <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+              <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+            </div>
+          </div>
+          
+          <!-- Quick Links -->
+          <div class="col-md-4 col-lg-2 mb-4 mb-md-0">
+            <h5 class="text-uppercase mb-4">Quick Links</h5>
+            <ul class="list-unstyled">
+              <li class="mb-2"><a href="services.html" class="text-white-50 text-decoration-none">Services</a></li>
+              <li class="mb-2"><a href="projects.html" class="text-white-50 text-decoration-none">Projects</a></li>
+              <li class="mb-2"><a href="solutions.html" class="text-white-50 text-decoration-none">Solutions</a></li>
+              <li class="mb-2"><a href="faq.html" class="text-white-50 text-decoration-none">FAQ</a></li>
+              <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Blog</a></li>
+              <li><a href="#contact" class="text-white-50 text-decoration-none">Contact</a></li>
+            </ul>
+          </div>
+          
+          <!-- Contact Info -->
+          <div class="col-md-4 col-lg-3 mb-4 mb-md-0">
+            <h5 class="text-uppercase mb-4">Contact Us</h5>
+            <ul class="list-unstyled">
+              <li class="mb-3 d-flex">
+                <i class="bi bi-geo-alt-fill me-3 text-primary"></i>
+                <span>Nairobi, Kenya</span>
+              </li>
+              <li class="mb-3 d-flex">
+                <i class="bi bi-telephone-fill me-3 text-primary"></i>
+                <span>+254 xxx xxx xxx</span>
+              </li>
+              <li class="d-flex">
+                <i class="bi bi-envelope-fill me-3 text-primary"></i>
+                <span>info@ecosaveafrica.com</span>
+              </li>
+            </ul>
+          </div>
+          
+          <!-- Newsletter -->
+          <div class="col-md-4 col-lg-3">
+            <h5 class="text-uppercase mb-4">Newsletter</h5>
+            <p class="text-white-50">Subscribe to our newsletter for the latest updates and insights.</p>
+            <form class="mt-3">
+              <div class="input-group mb-3">
+                <input type="email" class="form-control" placeholder="Your Email" aria-label="Your Email">
+                <button class="btn btn-primary" type="submit"><i class="bi bi-send"></i></button>
+              </div>
+            </form>
+          </div>
+        </div>
+        
+        <hr class="my-4 border-secondary">
+        
+        <!-- Copyright -->
+        <div class="row">
+          <div class="col-md-6 text-center text-md-start">
+            <p class="mb-0 text-white-50">&copy; 2023 EcoSave Africa. All rights reserved.</p>
+          </div>
+          <div class="col-md-6 text-center text-md-end">
+            <p class="mb-0 text-white-50">
+              <a href="#" class="text-white-50 text-decoration-none me-3">Privacy Policy</a>
+              <a href="#" class="text-white-50 text-decoration-none">Terms of Service</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/owl-carousel.js"></script>
+    <script src="assets/js/animation.js"></script>
+    <script src="assets/js/imagesloaded.js"></script>
+    <script src="assets/js/custom.js"></script>
+    
+    <!-- FAQ Toggle Script -->
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        const faqQuestions = document.querySelectorAll('.faq-question');
+        
+        faqQuestions.forEach(question => {
+          question.addEventListener('click', function() {
+            // Toggle active class on question
+            this.classList.toggle('active');
+            
+            // Get the answer element
+            const answer = this.nextElementSibling;
+            
+            // Toggle the answer visibility
+            if (answer.style.maxHeight) {
+              answer.style.maxHeight = null;
+              answer.style.padding = '0 25px';
+              answer.style.opacity = '0';
+              answer.classList.remove('show');
+            } else {
+              answer.style.maxHeight = answer.scrollHeight + 'px';
+              answer.style.padding = '20px 25px';
+              answer.style.opacity = '1';
+              answer.classList.add('show');
+            }
+            
+            // Close other open answers
+            faqQuestions.forEach(item => {
+              if (item !== question) {
+                item.classList.remove('active');
+                const otherAnswer = item.nextElementSibling;
+                otherAnswer.style.maxHeight = null;
+                otherAnswer.style.padding = '0 25px';
+                otherAnswer.style.opacity = '0';
+                otherAnswer.classList.remove('show');
+              }
+            });
+          });
+        });
+      });
+    </script>
+    
+    <script>
+      // Toggle FAQ items
+      document.querySelectorAll('.faq-question').forEach(question => {
+        question.addEventListener('click', () => {
+          const answer = question.nextElementSibling;
+          const isOpen = question.classList.contains('active');
+          
+          // Close all other open items
+          document.querySelectorAll('.faq-question').forEach(q => {
+            if (q !== question) {
+              q.classList.remove('active');
+              q.nextElementSibling.style.display = 'none';
+            }
+          });
+          
+          // Toggle current item
+          if (isOpen) {
+            question.classList.remove('active');
+            answer.style.display = 'none';
+          } else {
+            question.classList.add('active');
+            answer.style.display = 'block';
+            
+            // Scroll to the question if it's being opened
+            question.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }
+        });
+      });
+      
+      // Open specific FAQ from URL hash
+      window.addEventListener('DOMContentLoaded', () => {
+        if (window.location.hash) {
+          const targetId = window.location.hash.substring(1);
+          const targetElement = document.getElementById(targetId);
+          
+          if (targetElement && targetElement.classList.contains('faq-item')) {
+            const question = targetElement.querySelector('.faq-question');
+            const answer = targetElement.querySelector('.faq-answer');
+            
+            // Close all other open items
+            document.querySelectorAll('.faq-question').forEach(q => {
+              q.classList.remove('active');
+              q.nextElementSibling.style.display = 'none';
+            });
+            
+            // Open the target item
+            question.classList.add('active');
+            answer.style.display = 'block';
+            
+            // Scroll to the question
+            setTimeout(() => {
+              question.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }, 100);
+          }
+        }
+      });
+    </script>
+  </body>
+</html>

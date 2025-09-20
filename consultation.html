@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Schedule a consultation with EcoSave Africa's sustainability experts to discuss your environmental challenges and solutions.">
+    <meta name="keywords" content="EcoSave, Africa, environment, conservation, sustainability, green energy, eco-friendly, climate change, wildlife, reforestation">
+    <meta name="author" content="EcoSave Africa">
+    <meta name="theme-color" content="#2a7a3e">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+    <title>Schedule a Consultation | EcoSave Africa</title>
+
+    <!-- Bootstrap core CSS -->
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Additional CSS Files -->
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/templatemo-seo-dream.css">
+    <link rel="stylesheet" href="assets/css/animated.css">
+    <link rel="stylesheet" href="assets/css/owl.css">
+    <link rel="stylesheet" href="assets/css/ecosave-custom.css">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    
+    <!-- Animate CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  
+    <!-- AOS (Animate On Scroll) CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  
+  <!-- Custom styles for this template -->
+  <style>
+    /* Ensure header and hero touch and content is fully visible */
+    .header-area {
+      margin-bottom: 0 !important;
+      position: relative;
+      z-index: 1000;
+    }
+    
+    .consultation-hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('assets/images/consultation-hero.jpg') no-repeat center center/cover;
+      padding: 150px 0 100px;
+      color: white;
+      position: relative;
+      margin: 0;
+      min-height: 60vh;
+      display: flex;
+      align-items: center;
+    }
+    
+    .consultation-hero .container {
+      position: relative;
+      z-index: 2;
+    }
+    
+    @media (max-width: 991.98px) {
+      .consultation-hero {
+        padding: 120px 0 80px;
+        min-height: 50vh;
+      }
+    }
+    
+    @media (max-width: 767.98px) {
+      .consultation-hero {
+        padding: 100px 0 60px;
+        min-height: auto;
+      }
+    }
+    
+    /* Benefits Section Styling */
+    .benefits-section {
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .benefit-card {
+      transition: all 0.3s ease;
+      border-radius: 10px;
+      overflow: hidden;
+      background: white;
+    }
+    
+    .benefit-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1) !important;
+    }
+    
+    .benefit-card .icon-wrapper {
+      transition: all 0.3s ease;
+      background-color: rgba(42, 122, 62, 0.1) !important;
+    }
+    
+    .benefit-card:hover .icon-wrapper {
+      animation: pulse 0.8s ease-in-out;
+      transform: scale(1.1);
+    }
+    
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1.1); }
+    }
+    
+    .hover-lift {
+      transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    }
+    
+    .hover-lift:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1) !important;
+    }
+    
+    .bg-purple {
+      background-color: #6f42c1 !important;
+    }
+    
+    /* Form Section Styling */
+    .form-section {
+      padding: 80px 0;
+      background-color: #f8f9fa;
+      position: relative;
+    }
+    
+    .consultation-form {
+      background: white;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 5px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    .form-control:focus {
+      border-color: #2a7a3e;
+      box-shadow: 0 0 0 0.25rem rgba(42, 122, 62, 0.25);
+    }
+    
+    .btn-consultation {
+      background-color: #2a7a3e;
+      color: white;
+      padding: 12px 30px;
+      font-weight: 600;
+      border: none;
+      transition: all 0.3s ease;
+    }
+    
+    .btn-consultation:hover {
+      background-color: #1f5c2f;
+      color: white;
+      transform: translateY(-2px);
+    }
+    
+    .benefit-item {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 20px;
+    }
+    
+    .benefit-icon {
+      background-color: rgba(42, 122, 62, 0.1);
+      color: #2a7a3e;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 15px;
+      flex-shrink: 0;
+    }
+    
+    .benefit-content h4 {
+      font-size: 18px;
+      margin-bottom: 5px;
+      color: #2c3e50;
+    }
+    
+    .benefit-content p {
+      color: #6c757d;
+      margin: 0;
+    }
+    
+    .required-field::after {
+      content: " *";
+      color: #dc3545;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ***** Preloader Start ***** -->
+  <div id="js-preloader" class="js-preloader">
+    <div class="preloader-inner">
+      <span class="dot"></span>
+      <div class="dots">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+  <!-- ***** Preloader End ***** -->
+
+  <!-- ***** Header Area Start ***** -->
+  <header class="header-area header-sticky wow slideInDown" data-wow-duration="0.75s" data-wow-delay="0s">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <nav class="main-nav">
+            <!-- ***** Logo Start ***** -->
+            <a href="index.html" class="logo">
+              <h4>EcoSave <span>Africa</span> <img src="assets/images/logo-icon.png" alt="EcoSave Africa Logo"></h4>
+            </a>
+            <!-- ***** Logo End ***** -->
+            <!-- ***** Menu Start ***** -->
+            <ul class="nav">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="solutions.html">Solutions</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><div class="main-blue-button"><a href="get-a-quote.html">Get a Quote</a></div></li>
+            </ul>        
+            <a class='menu-trigger'>
+              <span>Menu</span>
+            </a>
+            <!-- ***** Menu End ***** -->
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- ***** Header Area End ***** -->
+
+  <!-- ***** Consultation Hero ***** -->
+  <section class="consultation-hero">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-10 text-center">
+          <h1 class="display-4 fw-bold mb-4">Schedule a Consultation</h1>
+          <p class="lead mb-5">Book a personalized session with our sustainability experts to discuss your environmental challenges and explore tailored solutions for your organization.</p>
+          <a href="#consultation-form" class="btn btn-success btn-lg px-4 py-3">
+            <i class="bi bi-calendar-check me-2"></i>Book Your Consultation
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ***** Consultation Form Section ***** -->
+  <section id="consultation-form" class="form-section">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="consultation-form">
+            <h2 class="text-center mb-5">Tell Us About Your Needs</h2>
+            <form id="consultationForm" action="#" method="POST" class="needs-validation" novalidate>
+              <!-- Personal Information -->
+              <div class="row mb-4">
+                <div class="col-md-6 mb-3">
+                  <label for="fullName" class="form-label required-field">Full Name</label>
+                  <input type="text" class="form-control form-control-lg" id="fullName" name="fullName" required>
+                  <div class="invalid-feedback">Please provide your full name.</div>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="email" class="form-label required-field">Email Address</label>
+                  <input type="email" class="form-control form-control-lg" id="email" name="email" required>
+                  <div class="invalid-feedback">Please provide a valid email address.</div>
+                </div>
+              </div>
+              
+              <div class="row mb-4">
+                <div class="col-md-6 mb-3">
+                  <label for="phone" class="form-label required-field">Phone Number</label>
+                  <input type="tel" class="form-control form-control-lg" id="phone" name="phone" required>
+                  <div class="invalid-feedback">Please provide your phone number.</div>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="company" class="form-label required-field">Organization/Company Name</label>
+                  <input type="text" class="form-control form-control-lg" id="company" name="company" required>
+                  <div class="invalid-feedback">Please provide your organization name.</div>
+                </div>
+              </div>
+              
+              <!-- Industry Selection -->
+              <div class="mb-4">
+                <label for="industry" class="form-label required-field">Industry</label>
+                <select class="form-select form-select-lg" id="industry" name="industry" required>
+                  <option value="" selected disabled>Select your industry</option>
+                  <option value="Healthcare">Healthcare</option>
+                  <option value="Education">Education</option>
+                  <option value="Industry">Industry/Manufacturing</option>
+                  <option value="Agriculture">Agriculture</option>
+                  <option value="Hospitality">Hospitality</option>
+                  <option value="Retail">Retail</option>
+                  <option value="Municipal">Municipal/Government</option>
+                  <option value="Other">Other</option>
+                </select>
+                <div class="invalid-feedback">Please select your industry.</div>
+              </div>
+              
+              <!-- Challenge/Goal -->
+              <div class="mb-4">
+                <label for="challenge" class="form-label required-field">Main Challenge or Goal</label>
+                <textarea class="form-control form-control-lg" id="challenge" name="challenge" rows="4" required placeholder="Please describe your main environmental challenge, sustainability goals, or what you hope to achieve through this consultation."></textarea>
+                <div class="invalid-feedback">Please describe your main challenge or goal.</div>
+              </div>
+              
+              <!-- Consultation Preferences -->
+              <div class="row mb-4">
+                <div class="col-md-6 mb-3">
+                  <label class="form-label required-field">Preferred Consultation Method</label>
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="consultationMethod" id="methodPhone" value="Phone" required>
+                    <label class="form-check-label" for="methodPhone">
+                      Phone Call
+                    </label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="consultationMethod" id="methodZoom" value="Zoom" required>
+                    <label class="form-check-label" for="methodZoom">
+                      Zoom Meeting
+                    </label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="consultationMethod" id="methodInPerson" value="In-person" required>
+                    <label class="form-check-label" for="methodInPerson">
+                      In-person Meeting
+                    </label>
+                  </div>
+                  <div class="invalid-feedback">Please select your preferred consultation method.</div>
+                </div>
+                
+                <div class="col-md-6 mb-3">
+                  <label for="preferredDate" class="form-label required-field">Preferred Date & Time</label>
+                  <input type="datetime-local" class="form-control form-control-lg" id="preferredDate" name="preferredDate" required>
+                  <div class="form-text">Please provide your preferred date and time for the consultation.</div>
+                  <div class="invalid-feedback">Please select your preferred date and time.</div>
+                </div>
+              </div>
+              
+              <!-- Additional Information -->
+              <div class="mb-4">
+                <label for="additionalInfo" class="form-label">Additional Information</label>
+                <textarea class="form-control form-control-lg" id="additionalInfo" name="additionalInfo" rows="3" placeholder="Any other information that would help us prepare for our consultation (optional)"></textarea>
+              </div>
+              
+              <!-- Submit Button -->
+              <div class="d-grid gap-2">
+                <button class="btn btn-success btn-lg btn-consultation" type="submit">
+                  <i class="bi bi-send me-2"></i>Request Consultation
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ***** Benefits Section ***** -->
+  <section class="benefits-section py-5 bg-light">
+    <div class="container">
+      <div class="row justify-content-center mb-5">
+        <div class="col-lg-8 text-center">
+          <span class="text-uppercase text-success fw-bold d-block mb-3">Why Choose Us</span>
+          <h2 class="display-5 fw-bold mb-3">Why Schedule a Consultation?</h2>
+          <p class="lead text-muted">Our consultations provide valuable insights and actionable strategies tailored to your specific needs.</p>
+        </div>
+      </div>
+      
+      <div class="row g-4">
+        <!-- Benefit Card 1 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="card h-100 benefit-card border-0 shadow-sm hover-lift">
+            <div class="card-body p-4 text-center">
+              <div class="icon-wrapper rounded-circle d-inline-flex align-items-center justify-content-center mb-4" style="width: 70px; height: 70px;">
+                <i class="bi bi-people-fill fs-2 text-success"></i>
+              </div>
+              <h4 class="mb-3">Expert Guidance</h4>
+              <p class="text-muted mb-0">Get advice from experienced sustainability professionals who understand the African context and can provide practical solutions.</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Benefit Card 2 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
+          <div class="card h-100 benefit-card border-0 shadow-sm hover-lift">
+            <div class="card-body p-4 text-center">
+              <div class="icon-wrapper bg-primary bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center mb-4" style="width: 70px; height: 70px;">
+                <i class="bi bi-lightbulb fs-2 text-primary"></i>
+              </div>
+              <h4 class="mb-3">Customized Solutions</h4>
+              <p class="text-muted mb-0">Receive personalized recommendations tailored to your specific challenges, industry, and organizational goals.</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Benefit Card 3 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="card h-100 benefit-card border-0 shadow-sm hover-lift">
+            <div class="card-body p-4 text-center">
+              <div class="icon-wrapper bg-warning bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center mb-4" style="width: 70px; height: 70px;">
+                <i class="bi bi-graph-up fs-2 text-warning"></i>
+              </div>
+              <h4 class="mb-3">Strategic Planning</h4>
+              <p class="text-muted mb-0">Develop a clear, actionable roadmap for implementing sustainable practices that align with your business objectives.</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Benefit Card 4 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="250">
+          <div class="card h-100 benefit-card border-0 shadow-sm hover-lift">
+            <div class="card-body p-4 text-center">
+              <div class="icon-wrapper bg-info bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center mb-4" style="width: 70px; height: 70px;">
+                <i class="bi bi-cash-coin fs-2 text-info"></i>
+              </div>
+              <h4 class="mb-3">Cost Savings</h4>
+              <p class="text-muted mb-0">Identify and implement sustainable practices that reduce operational costs and improve your bottom line.</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Benefit Card 5 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="card h-100 benefit-card border-0 shadow-sm hover-lift">
+            <div class="card-body p-4 text-center">
+              <div class="icon-wrapper bg-danger bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center mb-4" style="width: 70px; height: 70px;">
+                <i class="bi bi-shield-check fs-2 text-danger"></i>
+              </div>
+              <h4 class="mb-3">Compliance Support</h4>
+              <p class="text-muted mb-0">Ensure your organization meets all environmental regulations and industry standards with our expert guidance.</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Benefit Card 6 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="350">
+          <div class="card h-100 benefit-card border-0 shadow-sm hover-lift">
+            <div class="card-body p-4 text-center">
+              <div class="icon-wrapper bg-purple bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center mb-4" style="width: 70px; height: 70px;">
+                <i class="bi bi-award fs-2" style="color: #6f42c1;"></i>
+              </div>
+              <h4 class="mb-3">Certification Guidance</h4>
+              <p class="text-muted mb-0">Navigate the certification process with expert advice on achieving relevant sustainability certifications.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- CTA Button -->
+      <div class="text-center mt-5" data-aos="fade-up" data-aos-delay="400">
+        <a href="#consultation-form" class="btn btn-success btn-lg px-5 py-3">
+          <i class="bi bi-calendar-check me-2"></i>Schedule Your Consultation
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ***** CTA Section ***** -->
+  <section class="cta-banner bg-primary text-white py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-8 text-center text-lg-start mb-4 mb-lg-0">
+          <h3 class="mb-0">Ready to take the next step towards sustainability?</h3>
+        </div>
+        <div class="col-lg-4 text-center text-lg-end">
+          <a href="#consultation-form" class="btn btn-warning btn-lg px-4">Schedule Your Consultation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ***** Footer ***** -->
+  <footer class="footer bg-dark text-white pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4">
+        <!-- About Column -->
+        <div class="col-lg-4 mb-4 mb-lg-0">
+          <h5 class="text-uppercase mb-4">EcoSave Africa</h5>
+          <p>Leading the way in sustainable environmental solutions across Africa with innovative waste management, water treatment, and renewable energy solutions.</p>
+          <div class="social-links mt-4">
+            <a href="#" class="text-white me-3"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+            <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+        
+        <!-- Quick Links -->
+        <div class="col-md-4 col-lg-2 mb-4 mb-md-0">
+          <h5 class="text-uppercase mb-4">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="services.html" class="text-white-50 text-decoration-none">Services</a></li>
+            <li class="mb-2"><a href="solutions.html" class="text-white-50 text-decoration-none">Solutions</a></li>
+            <li class="mb-2"><a href="about.html" class="text-white-50 text-decoration-none">About</a></li>
+            <li class="mb-2"><a href="blog.html" class="text-white-50 text-decoration-none">Blog</a></li>
+            <li><a href="contact.html" class="text-white-50 text-decoration-none">Contact</a></li>
+          </ul>
+        </div>
+        
+        <!-- Contact Info -->
+        <div class="col-md-4 col-lg-3 mb-4 mb-md-0">
+          <h5 class="text-uppercase mb-4">Contact Us</h5>
+          <ul class="list-unstyled">
+            <li class="mb-3 d-flex">
+              <i class="bi bi-geo-alt-fill me-3 text-primary"></i>
+              <span>Nairobi, Kenya</span>
+            </li>
+            <li class="mb-3 d-flex">
+              <i class="bi bi-telephone-fill me-3 text-primary"></i>
+              <span>+254 xxx xxx xxx</span>
+            </li>
+            <li class="d-flex">
+              <i class="bi bi-envelope-fill me-3 text-primary"></i>
+              <span>info@ecosaveafrica.com</span>
+            </li>
+          </ul>
+        </div>
+        
+        <!-- Newsletter -->
+        <div class="col-md-4 col-lg-3">
+          <h5 class="text-uppercase mb-4">Newsletter</h5>
+          <p class="text-white-50">Subscribe to our newsletter for the latest updates and insights.</p>
+          <form class="mt-3">
+            <div class="input-group mb-3">
+              <input type="email" class="form-control" placeholder="Your Email" aria-label="Your Email">
+              <button class="btn btn-primary" type="submit"><i class="bi bi-send"></i></button>
+            </div>
+          </form>
+        </div>
+      </div>
+      
+      <hr class="my-4 border-secondary">
+      
+      <!-- Copyright -->
+      <div class="row">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="mb-0 text-white-50">&copy; 2023 EcoSave Africa. All rights reserved.</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <p class="mb-0 text-white-50">
+            <a href="#" class="text-white-50 text-decoration-none me-3">Privacy Policy</a>
+            <a href="#" class="text-white-50 text-decoration-none">Terms of Service</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="vendor/jquery/jquery.min.js"></script>
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS (Animate On Scroll) JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="assets/js/isotope.min.js"></script>
+  <script src="assets/js/owl-carousel.js"></script>
+  <script src="assets/js/counter.js"></script>
+  <script src="assets/js/custom.js"></script>
+  
+  <!-- Form Validation Script -->
+  <script>
+    // Initialize AOS (Animate On Scroll)
+    document.addEventListener('DOMContentLoaded', function() {
+      AOS.init({
+        duration: 800,
+        easing: 'ease-in-out',
+        once: true,
+        mirror: false
+      });
+    });
+
+    // Form validation
+    (function () {
+      'use strict'
+      
+      // Fetch the form we want to apply custom Bootstrap validation styles to
+      var form = document.getElementById('consultationForm')
+      
+      // Prevent submission if form is invalid
+      form.addEventListener('submit', function (event) {
+        if (!form.checkValidity()) {
+          event.preventDefault()
+          event.stopPropagation()
+        } else {
+          // Form is valid, show success message or submit via AJAX
+          event.preventDefault()
+          
+          // Here you would typically submit the form data to your server
+          // For demo purposes, we'll just show an alert
+          alert('Thank you for your consultation request! We will contact you shortly to confirm your appointment.');
+          form.reset();
+          
+          // Scroll to top
+          window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+          });
+        }
+        
+        form.classList.add('was-validated')
+      }, false)
+      
+      // Set minimum date for date picker to today
+      const today = new Date();
+      const tomorrow = new Date(today);
+      tomorrow.setDate(tomorrow.getDate() + 1);
+      
+      // Format the date in YYYY-MM-DD format
+      const yyyy = tomorrow.getFullYear();
+      const mm = String(tomorrow.getMonth() + 1).padStart(2, '0');
+      const dd = String(tomorrow.getDate()).padStart(2, '0');
+      
+      document.getElementById('preferredDate').min = `${yyyy}-${mm}-${dd}T09:00`;
+      document.getElementById('preferredDate').value = `${yyyy}-${mm}-${dd}T09:00`;
+      
+      // Set max date to 3 months from now
+      const maxDate = new Date();
+      maxDate.setMonth(maxDate.getMonth() + 3);
+      const maxYyyy = maxDate.getFullYear();
+      const maxMm = String(maxDate.getMonth() + 1).padStart(2, '0');
+      const maxDd = String(maxDate.getDate()).padStart(2, '0');
+      
+      document.getElementById('preferredDate').max = `${maxYyyy}-${maxMm}-${maxDd}T17:00`;
+      
+    })()
+  </script>
+  
+</body>
+</html>

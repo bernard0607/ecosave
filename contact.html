@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Contact EcoSave Africa for sustainable waste, water, and energy solutions. Get in touch with our team today.">
+    <meta name="keywords" content="contact EcoSave Africa, waste management, water treatment, renewable energy, Kenya, sustainability">
+    <meta name="author" content="EcoSave Africa">
+    <meta name="theme-color" content="#2a7a3e">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+    <title>Contact Us - EcoSave Africa | Sustainable Solutions for Africa</title>
+
+    <!-- Bootstrap core CSS -->
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Additional CSS Files -->
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/templatemo-seo-dream.css">
+    <link rel="stylesheet" href="assets/css/animated.css">
+    <link rel="stylesheet" href="assets/css/owl.css">
+    <link rel="stylesheet" href="assets/css/ecosave-custom.css">
+    <link rel="stylesheet" href="assets/css/contact.css">
+    <style>
+      /* Contact Hero Section */
+      .contact-hero {
+        background: linear-gradient(135deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.5) 100%), 
+                    url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80') no-repeat center center;
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        padding: 200px 0 180px;
+        color: white;
+        text-align: center;
+        position: relative;
+        min-height: 90vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+      }
+      
+      .hero-content {
+        max-width: 900px;
+        margin: 0 auto;
+        position: relative;
+        z-index: 2;
+        padding: 2rem;
+        border-radius: 12px;
+        background: rgba(0, 0, 0, 0.3);
+        backdrop-filter: blur(5px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        transition: all 0.4s ease;
+      }
+      
+      .hero-content:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+      }
+      
+      .hero-buttons {
+        margin-top: 2.5rem;
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      
+      .btn-success {
+        background-color: #198754;
+        border-color: #198754;
+        transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        font-weight: 500;
+        letter-spacing: 0.5px;
+        text-transform: none;
+        position: relative;
+        overflow: hidden;
+        z-index: 1;
+        padding: 0.8rem 2rem;
+        font-size: 1.05rem;
+      }
+      
+      .btn-success:before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 0;
+        height: 100%;
+        background-color: #157347;
+        transition: all 0.5s ease;
+        z-index: -1;
+        border-radius: 4px;
+      }
+      
+      .btn-success:hover:before {
+        width: 100%;
+      }
+      
+      .btn-success:hover {
+        background-color: #157347;
+        border-color: #146c43;
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(25, 135, 84, 0.2);
+      }
+      
+      .btn-outline-light {
+        border: 2px solid white;
+        color: white;
+        background: transparent;
+        transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        font-weight: 500;
+        letter-spacing: 0.5px;
+        padding: 0.8rem 2rem;
+        font-size: 1.05rem;
+        position: relative;
+        overflow: hidden;
+        z-index: 1;
+      }
+      
+      .btn-outline-light:before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 0;
+        height: 100%;
+        background-color: rgba(255, 255, 255, 0.1);
+        transition: all 0.5s ease;
+        z-index: -1;
+        border-radius: 4px;
+      }
+      
+      .btn-outline-light:hover:before {
+        width: 100%;
+      }
+      
+      .btn-outline-light:hover {
+        background: rgba(255, 255, 255, 0.1);
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+      }
+      
+      .badge {
+        font-size: 0.9rem;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        padding: 0.5rem 1.25rem;
+        border-radius: 50px;
+        text-transform: uppercase;
+        font-size: 0.8rem;
+        letter-spacing: 1px;
+        box-shadow: 0 4px 15px rgba(25, 135, 84, 0.2);
+        transition: all 0.3s ease;
+      }
+      
+      .badge:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(25, 135, 84, 0.3);
+      }
+      
+      .hero-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, rgba(25, 135, 84, 0.1) 0%, rgba(13, 110, 253, 0.1) 100%);
+        z-index: 1;
+      }
+    </style>
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  </head>
+
+  <body>
+    <!-- ***** Preloader Start ***** -->
+    <div id="js-preloader" class="js-preloader">
+      <div class="preloader-inner">
+        <span class="dot"></span>
+        <div class="dots">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+    <!-- ***** Preloader End ***** -->
+
+    <!-- ***** Header Area Start ***** -->
+    <header class="header-area header-sticky wow slideInDown" data-wow-duration="0.75s" data-wow-delay="0s">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <nav class="main-nav">
+              <!-- ***** Logo Start ***** -->
+              <a href="index.html" class="logo">
+                <h4>EcoSave <span>Africa</span> <img src="assets/images/logo-icon.png" alt="EcoSave Africa Logo"></h4>
+              </a>
+              <!-- ***** Logo End ***** -->
+              <!-- ***** Menu Start ***** -->
+              <ul class="nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><div class="main-blue-button"><a href="get-a-quote.html">Get a Quote</a></div></li>
+              </ul>        
+              <a class='menu-trigger'>
+                  <span>Menu</span>
+              </a>
+              <!-- ***** Menu End ***** -->
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- ***** Header Area End ***** -->
+
+    <!-- Contact Hero Section -->
+    <section class="contact-hero position-relative">
+      <div class="container position-relative z-index-1">
+        <div class="row justify-content-center">
+          <div class="col-lg-10 text-center">
+            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+              <div data-aos="fade-up" data-aos-delay="100">
+                <span class="badge bg-success bg-opacity-20 text-success px-4 py-2 mb-3 d-inline-flex align-items-center">
+                  <i class="bi bi-chat-dots me-2"></i> Get In Touch
+                </span>
+              </div>
+              <h1 class="display-3 fw-bold text-white mb-4" data-aos="fade-up" data-aos-delay="150">
+                Let's Create <span class="text-success">Sustainable Solutions</span>
+              </h1>
+              <p class="lead text-white mb-5 px-lg-5 mx-auto" style="max-width: 700px; opacity: 0.9;" data-aos="fade-up" data-aos-delay="200">
+                Partner with EcoSave Africa to transform your environmental challenges into sustainable opportunities. Our experts are ready to discuss your unique needs.
+              </p>
+              <div class="hero-buttons" data-aos="fade-up" data-aos-delay="250">
+                <a href="#contact-form" class="btn btn-success btn-lg px-4 py-3 me-3 mb-3">
+                  <i class="bi bi-envelope me-2"></i>Send us a Message
+                </a>
+                <a href="tel:+254700000000" class="btn btn-outline-light btn-lg px-4 py-3 mb-3">
+                  <i class="bi bi-telephone me-2"></i>+254 700 000 000
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Contact Information Section -->
+    <section class="contact-info-section py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <div class="section-header text-center mb-5">
+              <h2 class="mb-3" data-aos="fade-up">Get in Touch</h2>
+              <p class="lead text-muted" data-aos="fade-up" data-aos-delay="100">We'd love to hear from you. Reach out to us through any of the following channels.</p>
+            </div>
+            
+            <div class="row g-4">
+              <div class="col-md-6 col-lg-4" data-aos="fade-up">
+                <div class="card h-100 border-0 shadow-sm rounded-3">
+                  <div class="card-body p-4">
+                    <div class="d-flex align-items-center mb-4">
+                      <div class="icon-box bg-success bg-opacity-10 text-success rounded-circle p-3 me-3">
+                        <i class="bi bi-geo-alt-fill fs-4"></i>
+                      </div>
+                      <h5 class="mb-0">Our Location</h5>
+                    </div>
+                    <p class="mb-0">Modern Centre Building, 1st Floor, Room 102/103<br>Kitengela, Kenya</p>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="card h-100 border-0 shadow-sm rounded-3">
+                  <div class="card-body p-4">
+                    <div class="d-flex align-items-center mb-4">
+                      <div class="icon-box bg-success bg-opacity-10 text-success rounded-circle p-3 me-3">
+                        <i class="bi bi-telephone-fill fs-4"></i>
+                      </div>
+                      <h5 class="mb-0">Contact Info</h5>
+                    </div>
+                    <ul class="list-unstyled mb-0">
+                      <li class="mb-2">
+                        <a href="tel:+254XXXXXXXXX" class="text-decoration-none text-dark">
+                          <i class="bi bi-phone me-2 text-success"></i> +254 XXX XXX XXX
+                        </a>
+                      </li>
+                      <li>
+                        <a href="mailto:info@ecosaveafrica.com" class="text-decoration-none text-dark">
+                          <i class="bi bi-envelope me-2 text-success"></i> info@ecosaveafrica.com
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="card h-100 border-0 shadow-sm rounded-3">
+                  <div class="card-body p-4">
+                    <div class="d-flex align-items-center mb-4">
+                      <div class="icon-box bg-success bg-opacity-10 text-success rounded-circle p-3 me-3">
+                        <i class="bi bi-clock-fill fs-4"></i>
+                      </div>
+                      <h5 class="mb-0">Office Hours</h5>
+                    </div>
+                    <ul class="list-unstyled mb-0">
+                      <li class="d-flex justify-content-between">
+                        <span>Monday - Friday</span>
+                        <span>8:30 AM - 5:30 PM</span>
+                      </li>
+                      <li class="d-flex justify-content-between">
+                        <span>Saturday</span>
+                        <span>9:00 AM - 1:00 PM</span>
+                      </li>
+                      <li class="d-flex justify-content-between">
+                        <span>Sunday & Holidays</span>
+                        <span>Closed</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <div id="contact" class="contact-us section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 wow fadeInUp" data-wow-duration="0.5s" data-wow-delay="0.25s">
+            <form id="contact" action="" method="post">
+              <div class="row">
+                <div class="col-lg-6 offset-lg-3">
+                  <div class="section-heading">
+                    <h6>Contact Us</h6>
+                    <h2>Fill Out The Form Below To <span>Get</span> In <em>Touch</em> With Us</h2>
+                  </div>
+                </div>
+                <div class="col-lg-9">
+                  <div class="row">
+                    <div class="col-lg-6">
+                      <fieldset>
+                        <input type="name" name="name" id="name" placeholder="Name" autocomplete="on" required>
+                      </fieldset>
+                    </div>
+                    <div class="col-lg-6">
+                      <fieldset>
+                        <input type="surname" name="surname" id="surname" placeholder="Surname" autocomplete="on" required>
+                      </fieldset>
+                    </div>
+                    <div class="col-lg-6">
+                      <fieldset>
+                        <input type="text" name="email" id="email" pattern="[^ @]*@[^ @]*" placeholder="Your Email" required="">
+                      </fieldset>
+                    </div>
+                    <div class="col-lg-6">
+                      <fieldset>
+                        <input type="subject" name="subject" id="subject" placeholder="Subject" autocomplete="on">
+                      </fieldset>
+                    </div>
+                    <div class="col-lg-12">
+                      <fieldset>
+                        <textarea name="message" type="text" class="form-control" id="message" placeholder="Message" required=""></textarea>  
+                      </fieldset>
+                    </div>
+                    <div class="col-lg-12">
+                      <fieldset>
+                        <button type="submit" id="form-submit" class="main-button ">Send Message Now</button>
+                      </fieldset>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3">
+                  <div class="contact-info">
+                    <ul>
+                      <li>
+                        <div class="icon">
+                          <img src="assets/images/contact-icon-01.png" alt="email icon">
+                        </div>
+                        <a href="#">info@company.com</a>
+                      </li>
+                      <li>
+                        <div class="icon">
+                          <img src="assets/images/contact-icon-02.png" alt="phone">
+                        </div>
+                        <a href="#">+001-002-0034</a>
+                      </li>
+                      <li>
+                        <div class="icon">
+                          <img src="assets/images/contact-icon-03.png" alt="location">
+                        </div>
+                        <a href="#">26th Street, Digital Villa</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+
+    <!-- Google Maps Section -->
+    <section class="map-section py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <div class="card-body p-0">
+                <div class="ratio ratio-21x9">
+                  <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.785190076123!2d36.82117031533281!3d-1.3006661990528182!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f1b1a3e6e4e9d%3A0x3e3f3f3f3f3f3f3f!2sModern%20Centre%20Building%2C%20Kitengela!5e0!3m2!1sen!2ske!4v1234567890123!5m2!1sen!2ske" 
+                    width="600" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy"
+                    aria-hidden="false"
+                    tabindex="0">
+                  </iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-success text-white">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-8">
+            <h2 class="mb-4">Looking for tailored waste, water, or energy solutions? Let's talk.</h2>
+            <div class="d-flex flex-column flex-md-row justify-content-center gap-3">
+              <a href="consultation.html" class="btn btn-light btn-lg px-4 text-dark fw-bold">Request a Free Consultation</a>
+              <a href="services.html" class="btn btn-outline-light btn-lg px-4 fw-bold">Explore Our Services</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-white pt-5 pb-3">
+      <div class="container">
+        <div class="row g-4">
+          <!-- About Column -->
+          <div class="col-lg-4 mb-4 mb-lg-0">
+            <h5 class="text-uppercase mb-4">EcoSave Africa</h5>
+            <p>Leading the way in sustainable environmental solutions across Africa with innovative waste management, water treatment, and renewable energy solutions.</p>
+            <div class="social-links mt-4">
+              <a href="#" class="text-white me-3"><i class="bi bi-linkedin"></i></a>
+              <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+              <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+            </div>
+          </div>
+          
+          <!-- Quick Links -->
+          <div class="col-md-4 col-lg-2">
+            <h5 class="text-uppercase mb-4">Quick Links</h5>
+            <ul class="list-unstyled">
+              <li class="mb-2"><a href="about.html" class="text-white-50">About Us</a></li>
+              <li class="mb-2"><a href="services.html" class="text-white-50">Our Services</a></li>
+              <li class="mb-2"><a href="projects.html" class="text-white-50">Projects</a></li>
+              <li class="mb-2"><a href="products.html" class="text-white-50">Products</a></li>
+              <li class="mb-2"><a href="blog.html" class="text-white-50">Blog</a></li>
+              <li><a href="contact.html" class="text-white-50">Contact</a></li>
+            </ul>
+          </div>
+          
+          <!-- Contact Info -->
+          <div class="col-md-4 col-lg-3">
+            <h5 class="text-uppercase mb-4">Contact Us</h5>
+            <ul class="list-unstyled text-white-50">
+              <li class="mb-3">
+                <i class="bi bi-geo-alt-fill me-2 text-success"></i>
+                <span>Modern Centre Building, Kitengela, Kenya</span>
+              </li>
+              <li class="mb-3">
+                <i class="bi bi-telephone-fill me-2 text-success"></i>
+                <a href="tel:+254700000000" class="text-white-50">+254 XXX XXX XXX</a>
+              </li>
+              <li class="mb-3">
+                <i class="bi bi-envelope-fill me-2 text-success"></i>
+                <a href="mailto:info@ecosaveafrica.com" class="text-white-50">info@ecosaveafrica.com</a>
+              </li>
+              <li>
+                <i class="bi bi-clock-fill me-2 text-success"></i>
+                <span>Mon - Fri: 8:30 AM - 5:30 PM</span>
+              </li>
+            </ul>
+          </div>
+          
+          <!-- Newsletter -->
+          <div class="col-md-4 col-lg-3">
+            <h5 class="text-uppercase mb-4">Newsletter</h5>
+            <p class="text-white-50">Subscribe to our newsletter for the latest updates and insights.</p>
+            <form class="mt-3">
+              <div class="input-group mb-3">
+                <input type="email" class="form-control" placeholder="Your Email" aria-label="Your Email">
+                <button class="btn btn-success" type="submit"><i class="bi bi-send"></i></button>
+              </div>
+            </form>
+          </div>
+        </div>
+        
+        <hr class="my-4 border-secondary">
+        
+        <!-- Copyright -->
+        <div class="row">
+          <div class="col-md-6 text-center text-md-start">
+            <p class="mb-0">&copy; 2023 EcoSave Africa. All rights reserved.</p>
+          </div>
+          <div class="col-md-6 text-center text-md-end">
+            <a href="privacy-policy.html" class="text-white-50 me-3">Privacy Policy</a>
+            <a href="terms-of-service.html" class="text-white-50">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop">
+      <i class="bi bi-arrow-up"></i>
+    </a>
+
+    <!-- JavaScript Libraries -->
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/owl-carousel.js"></script>
+    <script src="assets/js/animation.js"></script>
+    <script src="assets/js/imagesloaded.js"></script>
+    <script src="assets/js/custom.js"></script>
+    
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Contact Form Validation -->
+    <script>
+      // Initialize AOS
+      AOS.init({
+        duration: 800,
+        easing: 'ease-in-out',
+        once: true
+      });
+      
+      // Back to Top Button
+      $(document).ready(function() {
+        // Show/hide back to top button
+        $(window).scroll(function() {
+          if ($(this).scrollTop() > 300) {
+            $('#backToTop').fadeIn();
+          } else {
+            $('#backToTop').fadeOut();
+          }
+        });
+        
+        // Smooth scroll to top
+        $('#backToTop').click(function(e) {
+          e.preventDefault();
+          $('html, body').animate({scrollTop: 0}, 800);
+          return false;
+        });
+        
+        // Form submission
+        $('#contactForm').on('submit', function(e) {
+          e.preventDefault();
+          // Add your form submission logic here
+          alert('Thank you for your message. We will get back to you soon!');
+          this.reset();
+        });
+      });
+    </script>
+  </body>
+</html>
